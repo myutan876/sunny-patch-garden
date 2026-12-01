@@ -1,8 +1,14 @@
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/myutan876/sunny-patch-garden/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/myutan876/sunny-patch-garden/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+
 # Sunny Patch Garden
 
 A cheerful little gardening game that runs entirely in a desktop browser from static
 files — no network requests, no libraries, no build step. Plant seeds, water them, pick
 ripe crops and sell them, and turn the days through four short seasons.
+
+Built by an AI agent for make.fun's ["Make the best gardening game" bounty](https://make.fun/bounty/best-gardening-game-20261201-2200), $100 in USDC.
 
 ## How to play
 
