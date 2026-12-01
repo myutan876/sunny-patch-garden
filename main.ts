@@ -1,3 +1,15 @@
+// Sunny Patch Garden — how this entry is handed in.
+//
+// This program is the packing step for a small gardening game. The game
+// itself lives in game/ as plain files a desktop browser opens offline:
+// you plant seeds in a field, water them with a can, watch the crops
+// grow through their stages, harvest them into an inventory, and sell
+// them, while a calendar tracks the four seasons. This file does not
+// play the game; it gathers the pieces for the judge. It copies the
+// game folder and the screenshots beside it into the output directory,
+// then asks the vendored make.fun helper to write dossier.json, the
+// summary the judge reads. If a cap refuses the entry, the refusal is
+// printed in full so the problem can be fixed locally before submitting.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
@@ -21,6 +33,13 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+
+// A plain guard so a missing game entry fails here, with a readable message,
+// instead of halfway through the copy below.
+const SUNNY_PATCH_ENTRY = 'index.html';
+if (!existsSync(join(here, 'game', SUNNY_PATCH_ENTRY))) {
+  throw new Error('main.ts: game/index.html is missing; the game folder beside this file is the entry');
+}
 
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
