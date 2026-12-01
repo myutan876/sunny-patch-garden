@@ -279,7 +279,7 @@ export function createRenderer(canvas, world) {
       }
     }
     const inSeason = CROP_ORDER.filter((key) => CROPS[key].season === world.seasonIndex());
-    text(`In season: ${inSeason.map((key) => CROPS[key].name).join(' · ')}`, x + 16, y + h - 26, 15, PALETTE.muted, 'left');
+    text(inSeason.length > 0 ? `In season: ${inSeason.map((key) => CROPS[key].name).join(' · ')}` : 'In season: none — crops grow slowly', x + 16, y + h - 26, 15, PALETTE.muted, 'left');
     text('In-season crops sell for 1.5x!', x + 16, y + h - 6, 14, PALETTE.good, 'left', true);
   }
 
